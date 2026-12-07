@@ -1,0 +1,53 @@
+key,value,unit,note
+alpha,0.007297,1,fine-structure constant
+beta,0.0005446,1,electron-to-proton mass ratio
+alpha_G,5.906e-39,1,G m_p^2 / (hbar c)
+planet_max_mass,2.297e+27,kg,(alpha/alpha_G)^(3/2) m_p; Jupiter 1.90e27
+planet_max_radius,5.882e+07,m,Jupiter 6.99e7
+star_mass,3.685e+30,kg,alpha_G^(-3/2) m_p
+white_dwarf_radius,5.025e+06,m,Sirius B 5.85e6
+neutron_star_radius,2737,m,typical 1.2e4
+cold_rmax_mu1,8.844e+07,m,"largest radius of a cold sphere, mu_e=1"
+cold_m_at_rmax_mu1,4.141e+27,kg,"mass at that radius, mu_e=1"
+cold_last_stable_mu1,5.887,M_sun,heaviest mass with a minimum on the grid
+cold_rmax_mu2,4.422e+07,m,"largest radius of a cold sphere, mu_e=2"
+cold_m_at_rmax_mu2,1.101e+27,kg,"mass at that radius, mu_e=2"
+cold_last_stable_mu2,1.566,M_sun,heaviest mass with a minimum on the grid
+share_quantum_jupiter,0.3333,1,virial: expected 1/3 (hydrogen)
+share_em_jupiter,0.42,1,electromagnetic share
+share_gravity_jupiter,0.2467,1,gravitational share
+share_quantum_sun,0.3384,1,virial: expected 1/3 (hydrogen)
+share_em_sun,0.01075,1,electromagnetic share
+share_gravity_sun,0.6509,1,gravitational share
+wd_radius_0.6,7.17e+06,m,Procyon B 8.6e6
+wd_radius_1.02,4.798e+06,m,Sirius B 5.85e6
+rar_equal_share,5.765e-11,m/s^2,baryon and dark shares equal at (ln 2)^2 g_dagger
+rar_surface_density,137,M_sun/pc^2,g_dagger/(2 pi G)
+g_dagger_over_cH0,0.1833,1,seed iteration 114: not beyond chance
+hawking_T_1,6.168e-08,K,"Hawking temperature, 1 M_sun"
+evaporation_1,2.097e+67,yr,"Hawking lifetime, 1 M_sun"
+t_H_exceeds_cmb_1,308.5,Gyr from now,pure-Lambda future expansion
+hawking_T_4e6,1.542e-14,K,"Hawking temperature, 4e6 M_sun"
+evaporation_4e6,1.342e+87,yr,"Hawking lifetime, 4e6 M_sun"
+t_H_exceeds_cmb_4e6,575,Gyr from now,pure-Lambda future expansion
+hawking_T_1e9,6.168e-17,K,"Hawking temperature, 1e9 M_sun"
+evaporation_1e9,2.097e+94,yr,"Hawking lifetime, 1e9 M_sun"
+t_H_exceeds_cmb_1e9,671.8,Gyr from now,pure-Lambda future expansion
+hawking_T_2.7e11,2.285e-19,K,"Hawking temperature, 2.7e11 M_sun"
+evaporation_2.7e11,4.128e+101,yr,"Hawking lifetime, 2.7e11 M_sun"
+t_H_exceeds_cmb_2.7e11,769.9,Gyr from now,pure-Lambda future expansion
+efold_lambda,17.53,Gyr,future e-folding time of the CMB temperature
+eddington_1e9,1.257e+40,W,"Eddington luminosity, 1e9 M_sun"
+salpeter_time,5.005e+07,yr,e-folding growth at efficiency 0.1
+lambda_lp2,2.85e-122,1,cosmological constant in Planck units
+de_sitter_entropy,3.307e+122,1,3 pi / (Lambda l_P^2)
+t0_over_tP_squared,6.526e+121,1,"age in Planck times, squared"
+matter_mass_hubble,2.911e+52,kg,matter in the Hubble volume
+matter_ticks,1.08e+121,1,M c^2 t0 / hbar
+dark_share_of_ticks,0.8427,1,share of the ticks carried by dark matter
+v_over_MPl,2.017e-17,1,Higgs vacuum value in Planck units
+rho_lambda_quarter,2.24,meV,dark-energy scale
+ratio_to_v2_over_MPl,451.2,1,"numerology check, full Planck mass"
+ratio_to_v2_over_MPl_reduced,90,1,"numerology check, reduced Planck mass"
+compton_f_electron,1.236e+20,Hz,electron Compton frequency
+compton_f_proton,2.269e+23,Hz,proton Compton frequency

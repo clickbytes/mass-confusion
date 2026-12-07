@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+external/
+# Sibling projects cloned by related/fetch.py (T-0003 turns them into submodules)
+related/time-matters/
+related/seed/
+related/research-boilerplate/
+# build/BRIEF.md and build/paper.md are generated and tracked; printed editions are not.
+build/*.html
+build/*.pdf
+build/hello.md
