@@ -55,7 +55,7 @@ No claim is derived yet.
 | Needs | Open |
 | --- | --- |
 | data (the project can do these unaided) | Q-0002 Is the preference for a heavier electron at recombination a case of two scales, and do existing bounds exclude it?<br>Q-0003 What do observations allow for a difference of scale between dark and ordinary matter?<br>Q-0004 Can any difference between neutrons in motion and at rest, allowed by existing time-dilation bounds, reach the beam-bottle lifetime gap?<br>Q-0005 Can the end of the cosmic timeline be told from its beginning by any invariant, and what must black-hole evaporation achieve for it not to be?<br>Q-0006 Does vacuum-energy sequestering give a relation between the Higgs scale and the cosmological constant through the history of matter, and what does it predict?<br>T-0005 Read in full the sources of Q-0002 before its iteration opens |
-| access | T-0002 Open the related repositories to code: network access for the astronomical archives<br>T-0003 Turn the pinned sibling repositories into git submodules |
+| access | T-0002 Open the related repositories to code: network access for the astronomical archives |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0004 Decide whether to create clickbytes/quasars for the atlas of objects and the cosmic timeline |
 
 ## Recent versions

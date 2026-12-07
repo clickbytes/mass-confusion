@@ -15,7 +15,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Work that needs someone or something outside
 
-- [T-0003](tasks/T-0003.md) · Turn the pinned sibling repositories into git submodules · needs access · raised in 0.1.0
+Nothing.
 
 ## Blocked
 
@@ -23,4 +23,4 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Closed
 
-None.
+1 done.

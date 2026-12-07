@@ -12,8 +12,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Questions | 6 open or proposed, of 6 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 0: none |
-| Sources | 14: 2 fulltext, 4 abstract, 4 extract, 2 secondary, 2 not read |
-| Open tasks | 5, of which 4 wait for a decision or for someone outside |
+| Sources | 15: 2 fulltext, 4 abstract, 5 extract, 2 secondary, 2 not read |
+| Open tasks | 4, of which 3 wait for a decision or for someone outside |
 | Changes, by the way each cut | 1 against, 0 for, 3 neutral |
 
 ## What has been overturned
@@ -54,7 +54,6 @@ None.
 
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0002](../tasks/T-0002.md) · blocked · needs access · Open the related repositories to code: network access for the astronomical archives
-- [T-0003](../tasks/T-0003.md) · work · needs access · Turn the pinned sibling repositories into git submodules
 - [T-0004](../tasks/T-0004.md) · decide · needs author · Decide whether to create clickbytes/quasars for the atlas of objects and the cosmic timeline
 
 ## Latest released changes
