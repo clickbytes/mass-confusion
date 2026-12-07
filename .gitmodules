@@ -1,0 +1,9 @@
+[submodule "related/time-matters"]
+	path = related/time-matters
+	url = https://github.com/clickbytes/time-matters
+[submodule "related/seed"]
+	path = related/seed
+	url = https://github.com/clickbytes/seed
+[submodule "related/research-boilerplate"]
+	path = related/research-boilerplate
+	url = https://github.com/clickbytes/research-boilerplate
