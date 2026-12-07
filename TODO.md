@@ -12,6 +12,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work the project can do unaided
 
 - [T-0005](tasks/T-0005.md) · Read in full the sources of Q-0002 before its iteration opens · needs data · raised in 0.1.0
+- [T-0006](tasks/T-0006.md) · Find why the saved scales table differs from a fresh computation in the last digit of cold_rmax_mu1 · needs data · raised in 0.1.0
 
 ## Work that needs someone or something outside
 
