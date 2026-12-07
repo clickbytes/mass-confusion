@@ -8,6 +8,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 - [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
 - [T-0004](tasks/T-0004.md) · Decide whether to create clickbytes/quasars for the atlas of objects and the cosmic timeline · needs author · raised in 0.1.0
+- [T-0007](tasks/T-0007.md) · Choose the question of the first iteration: Q-0002 as decided, or Q-0007 · needs author · raised in 0.1.0
 
 ## Work the project can do unaided
 

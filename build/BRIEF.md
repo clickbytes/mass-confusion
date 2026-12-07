@@ -9,11 +9,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 12: 1 assumed, 5 reported, 5 computed, 1 open |
-| Questions | 6 open or proposed, of 6 |
+| Questions | 8 open or proposed, of 8 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 0: none |
-| Sources | 15: 2 fulltext, 4 abstract, 5 extract, 2 secondary, 2 not read |
-| Open tasks | 5, of which 3 wait for a decision or for someone outside |
+| Sources | 21: 2 fulltext, 10 abstract, 5 extract, 2 secondary, 2 not read |
+| Open tasks | 6, of which 4 wait for a decision or for someone outside |
 | Changes, by the way each cut | 1 against, 0 for, 3 neutral |
 
 ## What has been overturned
@@ -45,6 +45,8 @@ Nothing yet.
 | [Q-0004](../questions/Q-0004.md) | Can any difference between neutrons in motion and at rest, allowed by existing time-dilation bounds, reach the beam-bottle lifetime gap? | proposed | data | The neutron speeds of each experiment, the special-relativistic dilation at those speeds, and the largest anomalous rate the time-matters bounds allow, combined into the largest gap any such model can make. Prediction w… |
 | [Q-0005](../questions/Q-0005.md) | Can the end of the cosmic timeline be told from its beginning by any invariant, and what must black-hole evaporation achieve for it not to be? | proposed | data | A literature pass on Penrose's Weyl curvature hypothesis and conformal cyclic cosmology, on the CPT-symmetric universe (S-0011) and on the fate of the last electrons, ending in a list of invariants that differ between t… |
 | [Q-0006](../questions/Q-0006.md) | Does vacuum-energy sequestering give a relation between the Higgs scale and the cosmological constant through the history of matter, and what does it predict? | proposed | data | 1. The full text of S-0003 and of the later local formulations; whether anyone has written Λ as a function of v and the history of matter. 2. If not: for a simple history (matter, Λ, collapse) compute the lifetime that… |
+| [Q-0007](../questions/Q-0007.md) | Does a field that shifts the Higgs scale relative to the QCD scale give an observable difference of scale between kinds of matter within existing bounds? | proposed | data | 1. A literature pass before any computation: S-0019 in full (how a light scalar's couplings to the quark-mass, gluonic and electromagnetic parts of mass turn into a difference of free fall between two compositions); S-0… |
+| [Q-0008](../questions/Q-0008.md) | Which content of the desert between the top mass and the Planck scale survives every condition at once, and does any of it shift one kind of matter relative to another? | proposed | data | The first half: the closing reports of studies P4 (dark matter), P5 (neutrinos) and P9 (one resident) of `clickbytes/dessert`, imported as a source record pinned to a commit. The second half: for each resident that surv… |
 
 ## Iterations under way
 
@@ -55,6 +57,7 @@ None.
 - [T-0001](../tasks/T-0001.md) · decide · needs author · Write the first formulation of the hypothesis and choose the question of the first iteration
 - [T-0002](../tasks/T-0002.md) · blocked · needs access · Open the related repositories to code: network access for the astronomical archives
 - [T-0004](../tasks/T-0004.md) · decide · needs author · Decide whether to create clickbytes/quasars for the atlas of objects and the cosmic timeline
+- [T-0007](../tasks/T-0007.md) · decide · needs author · Choose the question of the first iteration: Q-0002 as decided, or Q-0007
 
 ## Latest released changes
 
