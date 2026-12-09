@@ -1,4 +1,4 @@
-# A draft: every pull request and every push to a version or a research branch is
+# Every pull request and every push to a version or a research branch is
 # validated and tested. Nothing is published and nothing is tagged; a release is
 # made only by release.yml, on a push to the main branch that carries a new version.
 name: ci

@@ -188,9 +188,25 @@ def read(path=OUT):
         return list(csv.DictReader(f))
 
 
+def same(saved, fresh, rel=1.5e-3):
+    """Two tables agree: keys, units and notes exactly, values to within one unit in the fourth significant digit.
+
+    A value printed with four digits can sit on a rounding boundary (cold_rmax_mu1 prints as 8.844e+07 or
+    8.845e+07 depending on the platform's floating point), so the values are compared as numbers."""
+    if len(saved) != len(fresh):
+        return False
+    for a, b in zip(saved, fresh):
+        if (a["key"], a["unit"], a["note"]) != (b["key"], b["unit"], b["note"]):
+            return False
+        x, y = float(a["value"]), float(b["value"])
+        if abs(x - y) > rel * max(abs(x), abs(y)):
+            return False
+    return True
+
+
 if __name__ == "__main__":
     if "--check" in sys.argv:
-        ok = read() == table()
+        ok = same(read(), table())
         print("scales.csv matches" if ok else "scales.csv differs from a fresh computation")
         sys.exit(0 if ok else 1)
     write()
