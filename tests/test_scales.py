@@ -20,7 +20,13 @@ def value(key):
 
 class Scales(unittest.TestCase):
     def test_saved_table_is_reproduced(self):
-        self.assertEqual(S.read(), S.table(), "analysis/results/scales.csv differs from a fresh computation")
+        self.assertTrue(S.same(S.read(), S.table()), "analysis/results/scales.csv differs from a fresh computation")
+
+    def test_comparison_rejects_a_real_difference(self):
+        fresh = S.table()
+        changed = [dict(r) for r in fresh]
+        changed[0]["value"] = "%.4g" % (float(changed[0]["value"]) * 1.01)
+        self.assertFalse(S.same(changed, fresh))
 
     def test_bare_scalings_are_within_a_factor_of_five(self):
         """The bare products of alpha, beta and alpha_G land within a factor 5 of the object they name."""
