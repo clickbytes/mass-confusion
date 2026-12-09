@@ -49,6 +49,20 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 Mass Confusion is one of four related projects of the same author. It imports what its siblings settled and does not repeat it: [time-matters](https://github.com/clickbytes/time-matters) (the relational time of matter, and the theorem that time carried by matter is observable only through differences of scale), [seed](https://github.com/clickbytes/seed) (what the constants and formulas of physics have in common, measured against chance) and [research-boilerplate](https://github.com/clickbytes/research-boilerplate) (the form of this repository). The pinned commits are in [`related/README.md`](related/README.md), and the conversation the project grew out of is in [`docs/CONTEXT.md`](docs/CONTEXT.md).
 
+<!-- related:start · generated from the relations registry of clickbytes/clickbytes; do not edit -->
+## Related projects
+
+Projects of the same lab that this one continues, uses or is used by. The list is generated from [`relations.toml`](https://github.com/clickbytes/clickbytes/blob/main/relations.toml); the terms are in the [glossary](https://github.com/clickbytes/clickbytes/blob/main/GLOSSARY.md).
+
+| Project | Relation | What it means here |
+|---|---|---|
+| [DESSERT](https://github.com/clickbytes/dessert) | imports from | Q-0008 imports the closing reports of DESSERT's studies on dark matter (P4), neutrinos (P5) and one resident (P9); all three are closed. |
+| [SEED](https://github.com/clickbytes/SEED) | imports from | Reads SEED's rows E1, E12 and E14 as secondary sources (S-0015) and the owner's lambda as the working core of its context. |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | sibling of | Held as a submodule of the proposal; its translation is named correspondence there (Q-0006). |
+| [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | imports from | Takes its C-0001 (clock rates belong to matter; a convention while every kind of matter shares one scale) from time-matters D3-001. |
+
+<!-- related:end -->
+
 ## Reproducing the numbers
 
 Each number is produced by a command listed in the [analysis guide](analysis/README.md). `python research.py context ID` prints one record and what it rests on; `python research.py check ID` runs the tests a claim names as its evidence.
