@@ -58,7 +58,7 @@ Projects of the same lab that this one continues, uses or is used by. The list i
 |---|---|---|
 | [DESSERT](https://github.com/clickbytes/dessert) | imports from | Q-0008 imports the closing reports of DESSERT's studies on dark matter (P4), neutrinos (P5) and one resident (P9); all three are closed. |
 | [SEED](https://github.com/clickbytes/SEED) | imports from | Reads SEED's rows E1, E12 and E14 as secondary sources (S-0015) and the owner's lambda as the working core of its context. |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | sibling of | Held as a submodule of the proposal; its translation is named correspondence there (Q-0006). |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | sibling of | Held as a submodule of the proposal; its translation is named correspondence there (Q-0006). |
 | [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | imports from | Takes its C-0001 (clock rates belong to matter; a convention while every kind of matter shares one scale) from time-matters D3-001. |
 
 <!-- related:end -->
@@ -75,6 +75,12 @@ python build.py --test      # before a version
 
 Nothing needs installing: the framework runs on the Python standard library. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
-## Citing and licence
+## Citing
 
-[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch. Text and code are under open licences; both texts are in [`LICENSES/`](LICENSES/).
+[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
