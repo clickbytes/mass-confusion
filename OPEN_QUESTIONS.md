@@ -8,7 +8,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **Status:** proposed · **Needs:** author · [record](questions/Q-0001.md)
 
-**Blocks:** Q-0002, Q-0003, Q-0004, Q-0005, Q-0006
+**Blocks:** Q-0002, Q-0003, Q-0004, Q-0005, Q-0006, Q-0007, Q-0008
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
@@ -51,6 +51,22 @@ Generated from the question records in `questions/`: where the thinking forks, w
 **Blocked by:** Q-0001
 
 **What would close it.** 1. The full text of S-0003 and of the later local formulations; whether anyone has written Λ as a function of v and the history of matter. 2. If not: for a simple history (matter, Λ, collapse) compute the lifetime that reproduces the observed Λ l_P² = 2.85e-122 from the observed v, and seal the prediction it implies for the dark-energy equation of state before comparing it with DESI. The verdict is *new* only if the prediction is sealed before the data that test it.
+
+## Q-0007 · Does a field that shifts the Higgs scale relative to the QCD scale give an observable difference of scale between kinds of matter within existing bounds?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0007.md)
+
+**Blocked by:** Q-0001
+
+**What would close it.** 1. A literature pass before any computation: S-0019 in full (how a light scalar's couplings to the quark-mass, gluonic and electromagnetic parts of mass turn into a difference of free fall between two compositions); S-0020 in full; the laboratory bounds on the drift of m_e/m_p from comparisons of optical and hyperfine or molecular clocks, and the quasar-absorption bounds, each with its epoch and what it holds fixed (the list in SEED's `research/electron-proton-seed/README.md`, S-0010, is the starting point). 2. One table: for a field that shifts v/Λ_QCD by a fraction δ, the size of the three observables (Eötvös parameter for titanium against platinum, drift of m_e/m_p today, m_e/m_p at the epochs of the quasar bounds and at recombination) per unit δ, each against its bound. The prediction is written before the table is filled. 3. The verdict in the scheme of the hypothesis: *known* if the dilaton literature already states the result; *new* only if a window remains and it names an observation that would close it; *out-of-reach* if no bound can reach the shift.
+
+## Q-0008 · Which content of the desert between the top mass and the Planck scale survives every condition at once, and does any of it shift one kind of matter relative to another?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
+
+**Blocked by:** Q-0001
+
+**What would close it.** The first half: the closing reports of studies P4 (dark matter), P5 (neutrinos) and P9 (one resident) of `clickbytes/dessert`, imported as a source record pinned to a commit. The second half: for each resident that survives there, one line saying whether it couples differently to the Higgs-made and the QCD-made part of mass, with the source; a resident that does goes into the table of Q-0007.
 
 ## Settled
 

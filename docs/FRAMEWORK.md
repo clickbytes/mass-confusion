@@ -1,5 +1,9 @@
 # The research framework
 
+Before printing a draft, run `git submodule update --init -- related/research-boilerplate`
+from this project root. Only typesetting needs this submodule. The shared renderer
+uses the local records, build directory and project commit for the draft stamp.
+
 A way of running a speculative research programme in a repository, with a person as the author of the hypothesis and agents doing most of the analysis, verification and drafting. It was worked out from four projects that arrived at overlapping conventions separately, each rule after something went wrong without it:
 
 | Short name | Repository | What it is |
